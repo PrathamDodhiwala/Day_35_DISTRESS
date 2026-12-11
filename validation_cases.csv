@@ -1,0 +1,58 @@
+test_id,test,inputs,formula,expected,tolerance,actual_application,status
+D01,Public Z,Illustrative example in methodology,Public Z,2.81,1e-06,,Pending
+D02,Private Z,Illustrative example in methodology,Private Z,2.4558,1e-06,,Pending
+D03,Nonmanufacturing Z,Illustrative example in methodology,Nonmanufacturing Z,3.3600000000000003,1e-06,,Pending
+D04,Ohlson index,Illustrative example in methodology,Ohlson index,-0.9698431545860418,1e-06,,Pending
+D05,Ohlson logistic transform,Illustrative example in methodology,Ohlson logistic transform,0.2749117659319644,1e-06,,Pending
+D06,z_private,FY2024,z_private per methodology,2.773483350409836,1e-06,,Pending
+D07,current_ratio,FY2024,current_ratio per methodology,2.2962962962962963,1e-06,,Pending
+D08,quick_ratio,FY2024,quick_ratio per methodology,1.3703703703703705,1e-06,,Pending
+D09,cash_ratio,FY2024,cash_ratio per methodology,0.5925925925925926,1e-06,,Pending
+D10,interest_coverage,FY2024,interest_coverage per methodology,5.5,1e-06,,Pending
+D11,zmijewski,FY2024,zmijewski per methodology,-2.096396846064816,1e-06,,Pending
+D12,springate,FY2024,springate per methodology,1.811796875,1e-06,,Pending
+D13,fcf,FY2024,fcf per methodology,85.0,1e-06,,Pending
+D14,ccc,FY2024,ccc per methodology,62.66613247863248,1e-06,,Pending
+D15,z_private,FY2025,z_private per methodology,2.7259756097560977,1e-06,,Pending
+D16,current_ratio,FY2025,current_ratio per methodology,2.262121212121212,1e-06,,Pending
+D17,quick_ratio,FY2025,quick_ratio per methodology,1.231818181818182,1e-06,,Pending
+D18,cash_ratio,FY2025,cash_ratio per methodology,0.38333333333333336,1e-06,,Pending
+D19,interest_coverage,FY2025,interest_coverage per methodology,4.791666666666667,1e-06,,Pending
+D20,zmijewski,FY2025,zmijewski per methodology,-1.9683511142159986,1e-06,,Pending
+D21,springate,FY2025,springate per methodology,1.683809555629803,1e-06,,Pending
+D22,fcf,FY2025,fcf per methodology,-35.5,1e-06,,Pending
+D23,ccc,FY2025,ccc per methodology,71.95614589409553,1e-06,,Pending
+D24,z_private,FY2026,z_private per methodology,2.5395581804281346,1e-06,,Pending
+D25,current_ratio,FY2026,current_ratio per methodology,2.0325581395348835,1e-06,,Pending
+D26,quick_ratio,FY2026,quick_ratio per methodology,0.9627906976744186,1e-06,,Pending
+D27,cash_ratio,FY2026,cash_ratio per methodology,0.07906976744186046,1e-06,,Pending
+D28,interest_coverage,FY2026,interest_coverage per methodology,3.5,1e-06,,Pending
+D29,zmijewski,FY2026,zmijewski per methodology,-1.6883127146895671,1e-06,,Pending
+D30,springate,FY2026,springate per methodology,1.4125834755707274,1e-06,,Pending
+D31,fcf,FY2026,fcf per methodology,-127.5,1e-06,,Pending
+D32,ccc,FY2026,ccc per methodology,91.7866235758107,1e-06,,Pending
+D33,Stress cash,Base,34+CFO-100-interest-60+new borrowing,66.5,1e-06,,Pending
+D34,Stress cash,Revenue -10%,34+CFO-100-interest-60+new borrowing,54.099999999999966,1e-06,,Pending
+D35,Stress cash,Revenue -20%,34+CFO-100-interest-60+new borrowing,31.59999999999991,1e-06,,Pending
+D36,Stress cash,Materials +10%,34+CFO-100-interest-60+new borrowing,12.70999999999998,1e-06,,Pending
+D37,Stress cash,Opex +10%,34+CFO-100-interest-60+new borrowing,30.5,1e-06,,Pending
+D38,Stress cash,Interest +2pp,34+CFO-100-interest-60+new borrowing,56.75,1e-06,,Pending
+D39,Stress cash,Collections +15 days,34+CFO-100-interest-60+new borrowing,-12.404109589041127,1e-06,,Pending
+D40,Stress cash,Inventory +20%,34+CFO-100-interest-60+new borrowing,-25.5,1e-06,,Pending
+D41,Stress cash,Supplier credit -20%,34+CFO-100-interest-60+new borrowing,16.5,1e-06,,Pending
+D42,Stress cash,Borrowing +100,34+CFO-100-interest-60+new borrowing,159.375,1e-06,,Pending
+D43,Stress cash,Severe,34+CFO-100-interest-60+new borrowing,-338.128383561644,1e-06,,Pending
+D44,Zero assets,TA=0,ratio guard,N/M,1e-06,,Pending
+D45,Zero interest,interest=0,coverage guard,N/M,1e-06,,Pending
+D46,Negative equity,equity=-10,D/E guard,N/M,1e-06,,Pending
+D47,Negative retained earnings,"RE=-10, TA=100",RE/TA,-0.1,1e-06,,Pending
+D48,Negative EBIT,"EBIT=-10, interest=5",EBIT/interest,-2,1e-06,,Pending
+D49,Negative WC,CA=10 CL=20,CA-CL,-10,1e-06,,Pending
+D50,Missing input,cash blank,schema validation,Reject,1e-06,,Pending
+D51,Wrong applicability,"private company, public Z",market equity required,N/M,1e-06,,Pending
+D52,Private lower boundary,Z=1.23,inclusive grey,Grey,1e-06,,Pending
+D53,Private upper boundary,Z=2.9,inclusive grey,Grey,1e-06,,Pending
+D54,Debt service,"CFO=100, interest=20, principal=30",100/(20+30),2,1e-06,,Pending
+D55,Historical reconciliation,FY2026,1744-900-844,0,1e-06,,Pending
+D56,Severe funding gap,Severe,"max(0,-cash)",338.128383561644,1e-06,,Pending
+D57,CFO deterioration,FY2026 vs FY2025,72.5-124.5,-52,1e-06,,Pending

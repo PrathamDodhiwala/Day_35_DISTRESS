@@ -1,0 +1,2 @@
+# Day 35 — DISTRESS
+Start with methodology.md, assumptions.md and financial_model.xlsx. Read dataset_provenance.md before training. The full synthetic company panel and labels are separate CSVs. Join on company_id/year. For development, use technical_handoff.md and business_requirements.docx. For application testing, use financial_validation.xlsx and validation_cases.csv. The Python reference generator can be rerun in this directory using the included source_valuora_historical.csv. No ML results are included. The LinkedIn draft is not final until application testing.

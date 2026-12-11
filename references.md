@@ -1,0 +1,11 @@
+# References | checked 4 December 2026
+- Altman (1968), Financial Ratios, Discriminant Analysis and the Prediction of Corporate Bankruptcy. https://doi.org/10.1111/j.1540-6261.1968.tb00843.x
+- Altman et al. (2014), International analysis of Z-score models: https://www.unife.it/economia/lm.economia/insegnamenti/strategia-e-auditing-aziendale/offerte-di-stage/packaging-imolese-1/bibliografia-e-progetto/e-i-altman-h-kaufman-m-iwanicz-drozdowska-e-k-laitinen-e-a-suvas/at_download/file ; private variant coefficients also https://www.mdpi.com/2071-1050/14/2/851
+- Ohlson (1980), Financial Ratios and the Probabilistic Prediction of Bankruptcy. https://doi.org/10.2307/2490395 ; formula and historical cutoff cross-reference https://www.jeroenbouma.com/projects/financetoolkit/docs/models/ohlson-o-score (use original size and FFO definitions, not simplified substitutions).
+- Zmijewski (1984), Methodological Issues Related to the Estimation of Financial Distress Prediction Models. https://doi.org/10.2307/2490859 ; coefficient cross-reference https://doi.org/10.3390/jrfm13030058
+- Springate (1978), Predicting the Possibility of Failure in a Canadian Firm, Simon Fraser University, thesis; secondary formula reference https://doi.org/10.3390/jrfm13030058 and https://www.tradingview.com/support/solutions/43000597848-what-is-the-springate-score/ . Original thesis not retrieved.
+- ICAI, SA 570 (Revised), Going Concern and implementation guidance: https://www.icai.org/post/aasb-implementation-guide
+- IBBI official legislation register: https://ibbi.gov.in/legal-framework/act ; IBC 2016 and Amendment Act dated 6 April 2026. Regulations and commencement notifications: https://ibbi.gov.in/search/index/legalframework
+- RBI stressed asset directions: https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13145 ; historical 2019 framework https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11580&Mode=0 . Applicability depends on regulated lender category.
+- UCI Polish Companies Bankruptcy Data: https://archive.ics.uci.edu/dataset/365/polish+companies+bankruptcy+data (CC BY 4.0).
+- UCI Taiwanese Bankruptcy Prediction: https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction (CC BY 4.0).

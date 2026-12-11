@@ -1,0 +1,12 @@
+scenario,revenue_change,material_rate_change,opex_rate_change,interest_rate_increment,extra_collection_days,inventory_change,payables_change,new_borrowing
+Base,0,0,0,0,0,0,0,0
+Revenue -10%,-0.1,0,0,0,0,0,0,0
+Revenue -20%,-0.2,0,0,0,0,0,0,0
+Materials +10%,0,0.1,0,0,0,0,0,0
+Opex +10%,0,0,0.1,0,0,0,0,0
+Interest +2pp,0,0,0,0.02,0,0,0,0
+Collections +15 days,0,0,0,0,15,0,0,0
+Inventory +20%,0,0,0,0,0,0.2,0,0
+Supplier credit -20%,0,0,0,0,0,0,-0.2,0
+Borrowing +100,0,0,0,0,0,0,0,100
+Severe,-0.2,0.15,0.1,0.03,20,0.25,-0.2,0
